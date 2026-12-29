@@ -12,14 +12,28 @@ Deep green-black backgrounds, a bright blade-green accent (`#4cc15a`), and warm 
 
 ## Wallpapers
 
-Four original wallpapers, 2560x1440, drawn for this theme.
+Four original wallpapers, 2560x1440, made for this theme. Click a picture for the full-size file.
+
+<p align="center">
+<a href="backgrounds/1-three-blades.jpg"><img src="docs/wallpaper-three-blades.jpg" width="440"></a>
+<a href="backgrounds/2-moon-cut.jpg"><img src="docs/wallpaper-moon-cut.jpg" width="440"></a>
+<a href="backgrounds/3-mist-line.jpg"><img src="docs/wallpaper-mist-line.jpg" width="440"></a>
+<a href="backgrounds/4-green-wake.jpg"><img src="docs/wallpaper-green-wake.jpg" width="440"></a>
+</p>
+
+1. **Three Blades**: three fading lines meet at one gold point
+2. **Moon Cut**: a pale moon sliced by a single clean line
+3. **Mist Line**: one upright blade in layered green mist
+4. **Green Wake**: a bold green sweep on black
+
+## On your desktop
 
 | | |
 |---|---|
-| <img src="docs/desktop-1-three-blades.png" width="440"><br>**1. Three Blades**: three fading lines meet at one gold point | <img src="docs/desktop-2-moon-cut.png" width="440"><br>**2. Moon Cut**: a pale moon sliced by a single clean line |
-| <img src="docs/desktop-3-mist-line.png" width="440"><br>**3. Mist Line**: one upright blade in layered green mist | <img src="docs/desktop-4-green-wake.png" width="440"><br>**4. Green Wake**: a bold green sweep on black |
+| <img src="docs/desktop-1-three-blades.png" width="440"> | <img src="docs/desktop-2-moon-cut.png" width="440"> |
+| <img src="docs/desktop-3-mist-line.png" width="440"> | <img src="docs/desktop-4-green-wake.png" width="440"> |
 
-The full-size files are in [`backgrounds/`](backgrounds).
+Each desktop preview shows the bar, a terminal and a window in the theme's colors.
 
 ## Install
 
